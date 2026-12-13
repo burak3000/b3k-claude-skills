@@ -1,0 +1,324 @@
+{
+ "meta": {
+  "baslik": "Shylock'un Sarayı",
+  "eser": "Venedik Taciri — III. Perde, 1. Sahne (Shylock)",
+  "metin_kaynagi": "DEMO: Shakespeare'in İngilizce aslı (telifsiz). Kendi Türkçe çevirinle değiştirilecek.",
+  "rota": "Gece Rialto rıhtımından başla; palazzo salonunu geç; Shylock'un çalışma odasında bitir."
+ },
+ "rooms": [
+  {
+   "id": "rihtim",
+   "ad": "Rialto Rıhtımı",
+   "tur": "sahil",
+   "zaman": "gece",
+   "stil": "venedik",
+   "zemin": "arnavut",
+   "dekor": [
+    "saksi",
+    "fici"
+   ]
+  },
+  {
+   "id": "portego",
+   "ad": "Palazzo Portegosu",
+   "tur": "ic",
+   "zaman": "gece",
+   "stil": "venedik",
+   "zemin": "terrazzo",
+   "dekor": [
+    "sandik",
+    "perde",
+    "tablo",
+    "avize"
+   ]
+  },
+  {
+   "id": "calisma",
+   "ad": "Shylock'un Çalışma Odası",
+   "tur": "ic",
+   "zaman": "gece",
+   "stil": "tugla",
+   "zemin": "tas",
+   "dekor": [
+    "raf",
+    "sandik",
+    "lamba"
+   ]
+  }
+ ],
+ "loci": [
+  {
+   "n": 1,
+   "oda": "rihtim",
+   "yer": "direk",
+   "yer_ad": "Gondol direği",
+   "metin": "To bait fish withal: if it will feed nothing else, it will feed my revenge.",
+   "kisa": "Oltadaki balık",
+   "imge": "Kırmızı-beyaz çizgili gondol direğinin kolundan sarkan oltada dev, gümüş bir balık; ağzındaki yem kıpkırmızı. Balık başka hiçbir şeyi değil, intikamı besliyor.",
+   "obje": "fish",
+   "renk": "#9fb8c4",
+   "olcek": 0.9,
+   "animasyon": [
+    "salın"
+   ]
+  },
+  {
+   "n": 2,
+   "oda": "rihtim",
+   "yer": "banco",
+   "yer_ad": "Sarrafın tezgâhı",
+   "metin": "He hath disgraced me, and hindered me half a million;",
+   "kisa": "Ortadan kırık sikke",
+   "imge": "Yeşil çuhalı sarraf tezgâhında küçük altın yığınının yanında dev bir sikke tam ortadan ikiye ayrılmış: yarım milyon.",
+   "obje": "coins",
+   "renk": "#d9b44a",
+   "olcek": 0.75,
+   "animasyon": [
+    "nabız"
+   ]
+  },
+  {
+   "n": 3,
+   "oda": "rihtim",
+   "yer": "maske_vitrini",
+   "yer_ad": "Maske dükkânının vitrini",
+   "metin": "laughed at my losses, mocked at my gains, scorned my nation,",
+   "kisa": "Gülen maske",
+   "imge": "Maske dükkânının vitrininde bembeyaz bir maske kahkaha atarak sallanıyor; kayıplarına güldü, kazancıyla alay etti.",
+   "obje": "mask",
+   "renk": "#c9a24a",
+   "olcek": 0.9,
+   "animasyon": [
+    "süzül"
+   ]
+  },
+  {
+   "n": 4,
+   "oda": "rihtim",
+   "yer": "kuyu",
+   "yer_ad": "Meydan kuyusu",
+   "metin": "thwarted my bargains, cooled my friends, heated mine enemies;",
+   "kisa": "Buz ve ateş terazisi",
+   "imge": "Taş kuyunun ağzında duran terazi: bir kefesinde buz (dostları soğuttu), öbüründe alev (düşmanları kızıştırdı). Durmadan sallanıyor.",
+   "obje": "scale",
+   "renk": "#c9a24a",
+   "olcek": 0.65,
+   "animasyon": [
+    "salın"
+   ]
+  },
+  {
+   "n": 5,
+   "oda": "rihtim",
+   "yer": "kapi",
+   "yer_ad": "Palazzo kapısı",
+   "metin": "and what's his reason? I am a Jew.",
+   "kisa": "Kapıdaki soru işareti",
+   "imge": "Palazzonun kemerli kapısının üstünde, fener gibi altın ışıkla titreyen dev bir soru işareti: \"Sebebi ne?\"",
+   "obje": "question",
+   "renk": "#f2c14e",
+   "olcek": 0.9,
+   "animasyon": [
+    "titre"
+   ]
+  },
+  {
+   "n": 6,
+   "oda": "portego",
+   "yer": "portre",
+   "yer_ad": "Duvardaki portre",
+   "metin": "Hath not a Jew eyes?",
+   "kisa": "Portreden bakan göz",
+   "imge": "Salona girer girmez sağdaki yağlı boya portrenin önünde, nereye gidersen seni takip eden dev bir göz.",
+   "obje": "eye",
+   "renk": "#3a7bd5",
+   "olcek": 0.75,
+   "animasyon": [
+    "bak"
+   ]
+  },
+  {
+   "n": 7,
+   "oda": "portego",
+   "yer": "koltuk",
+   "yer_ad": "Kadife koltuk",
+   "metin": "hath not a Jew hands, organs, dimensions, senses, affections, passions?",
+   "kisa": "Avuçta atan kalp",
+   "imge": "Kırmızı kadife koltuğun minderinde açık bir avuç; içinde kıpkırmızı bir kalp atıyor: eller, organlar, duygular, tutkular.",
+   "obje": "handheart",
+   "renk": "#e0213a",
+   "olcek": 0.7,
+   "animasyon": [
+    "nabız"
+   ]
+  },
+  {
+   "n": 8,
+   "oda": "portego",
+   "yer": "masa",
+   "yer_ad": "Uzun yemek masası",
+   "metin": "fed with the same food, hurt with the same weapons,",
+   "kisa": "Ekmek ve hançer",
+   "imge": "Uzun yemek masasının başında aynı tabakta yan yana bir somun ekmek ve bir hançer, yavaşça dönüyor.",
+   "obje": "breaddagger",
+   "renk": "#b9782f",
+   "olcek": 0.7,
+   "animasyon": [
+    "dön"
+   ]
+  },
+  {
+   "n": 9,
+   "oda": "portego",
+   "yer": "bufe",
+   "yer_ad": "Mermer üstlü büfe",
+   "metin": "subject to the same diseases, healed by the same means,",
+   "kisa": "Şifa şişesi",
+   "imge": "Büfenin mermer tablasında cam bir şişe; içindeki yeşil şifa sıvısı nabız gibi parlıyor.",
+   "obje": "flask",
+   "renk": "#39d98a",
+   "olcek": 0.7,
+   "animasyon": [
+    "nabız",
+    "süzül"
+   ]
+  },
+  {
+   "n": 10,
+   "oda": "portego",
+   "yer": "somine",
+   "yer_ad": "Şömine",
+   "metin": "warmed and cooled by the same winter and summer, as a Christian is?",
+   "kisa": "Yarı güneş yarı kar küre",
+   "imge": "Yanan şöminenin rafında bir yüzü yakıcı güneş, öbür yüzü buz tutmuş kış olan dönen küre; arkanda ay ışıklı soğuk pencere.",
+   "obje": "sunsnow",
+   "renk": "#ffb627",
+   "olcek": 0.5,
+   "animasyon": [
+    "dön"
+   ]
+  },
+  {
+   "n": 11,
+   "oda": "calisma",
+   "yer": "dikis",
+   "yer_ad": "Dikiş masası",
+   "metin": "If you prick us, do we not bleed?",
+   "kisa": "İğne ve kan damlası",
+   "imge": "Kapıdan girince sağdaki dikiş masasında parmak ucuna batan uzun bir iğne; parmaktan durmadan kan damlıyor.",
+   "obje": "needledrop",
+   "renk": "#d1142b",
+   "olcek": 0.75,
+   "animasyon": [
+    "damla"
+   ]
+  },
+  {
+   "n": 12,
+   "oda": "calisma",
+   "yer": "pencere",
+   "yer_ad": "Gotik pencere",
+   "metin": "if you tickle us, do we not laugh?",
+   "kisa": "Dans eden tüy",
+   "imge": "Kadife perdeli gotik pencerenin önünde süzülüp kıvrılan dev beyaz bir tüy: gıdıklarsan güleriz.",
+   "obje": "feather",
+   "renk": "#f4f1ea",
+   "olcek": 0.8,
+   "animasyon": [
+    "süzül",
+    "salın"
+   ]
+  },
+  {
+   "n": 13,
+   "oda": "calisma",
+   "yer": "fici",
+   "yer_ad": "Şarap fıçıları",
+   "metin": "if you poison us, do we not die?",
+   "kisa": "Kafatası ve zehir",
+   "imge": "Köşedeki şarap fıçılarının üstünde, yanında yeşil zehir şişesi duran bir kafatası.",
+   "obje": "skull",
+   "renk": "#7cff4f",
+   "olcek": 0.7,
+   "animasyon": [
+    "süzül"
+   ]
+  },
+  {
+   "n": 14,
+   "oda": "calisma",
+   "yer": "silah",
+   "yer_ad": "Silah askısı",
+   "metin": "and if you wrong us, shall we not revenge?",
+   "kisa": "Birleşen kırık kılıç",
+   "imge": "Duvardaki silah askısında ikiye kırılmış bir kılıç; kopan parçası durmadan gövdesine kavuşuyor.",
+   "obje": "sword",
+   "renk": "#d5dde3",
+   "olcek": 1.0,
+   "animasyon": [
+    "birleş"
+   ]
+  },
+  {
+   "n": 15,
+   "oda": "calisma",
+   "yer": "ayna",
+   "yer_ad": "Duvar aynası ve konsol",
+   "metin": "If we are like you in the rest, we will resemble you in that.",
+   "kisa": "Karşılıklı aynalar",
+   "imge": "Büyük duvar aynasının önündeki konsolda karşılıklı duran iki küçük ayna ve arasında bir figür: her şeyde size benziyorsak bunda da benzeriz.",
+   "obje": "mirror",
+   "renk": "#8f6bd6",
+   "olcek": 0.6,
+   "animasyon": [
+    "dön"
+   ]
+  },
+  {
+   "n": 16,
+   "oda": "calisma",
+   "yer": "samdan",
+   "yer_ad": "Şamdan ve tabure",
+   "metin": "If a Jew wrong a Christian, what is his humility? Revenge.",
+   "kisa": "Eğik başlıktan alev",
+   "imge": "Şamdanın yanındaki taburede boynunu bükmüş başlıklı bir figür; tepesinden alev fışkırıyor: alçakgönüllülüğü intikamdır.",
+   "obje": "flame",
+   "renk": "#2b1a24",
+   "olcek": 0.8,
+   "animasyon": [
+    "titre"
+   ]
+  },
+  {
+   "n": 17,
+   "oda": "calisma",
+   "yer": "kursu",
+   "yer_ad": "Okuma kürsüsü",
+   "metin": "If a Christian wrong a Jew, what should his sufferance be by Christian example? Why, revenge.",
+   "kisa": "Örnek kitabından alev",
+   "imge": "Okuma kürsüsünde açık duran bir örnek kitabı; sayfalarından alev yükseliyor: \"Onların örneğine göre sabır nedir? İntikam.\"",
+   "obje": "bookflame",
+   "renk": "#6e1b2b",
+   "olcek": 0.8,
+   "animasyon": [
+    "titre"
+   ]
+  },
+  {
+   "n": 18,
+   "oda": "calisma",
+   "yer": "yazi_masasi",
+   "yer_ad": "Yazı masası",
+   "metin": "The villany you teach me, I will execute, and it shall go hard but I will better the instruction.",
+   "kisa": "Kendini yazan tahta",
+   "imge": "Kapının hemen yanındaki yazı masasında küçük bir kara tahta; tebeşir çizgileri kendi kendine yazılıyor: öğrettiğiniz kötülüğü hocamı geçerek uygulayacağım.",
+   "obje": "board",
+   "renk": "#f3ead8",
+   "olcek": 0.6,
+   "animasyon": [
+    "yaz"
+   ]
+  }
+ ],
+ "$schema_version": "0.3"
+}
