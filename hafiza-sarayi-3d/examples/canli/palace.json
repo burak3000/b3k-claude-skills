@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "baslik": "Canlı Sahne Örneği",
+  "eser": "Skill örneği · 3 durak"
+ },
+ "rooms": [
+  {
+   "id": "oda",
+   "ad": "Konak Odası",
+   "tur": "ic",
+   "zaman": "aksam",
+   "stil": "ahsap",
+   "zemin": "hali",
+   "dekor": [
+    "lamba",
+    "perde",
+    "sandik"
+   ]
+  }
+ ],
+ "loci": [
+  {
+   "n": 1,
+   "oda": "oda",
+   "yer": "yerde",
+   "yer_ad": "Bomboş dev kafa",
+   "metin": "Ah kafa, hiç düşünemedim!",
+   "kisa": "Ah kafa!",
+   "imge": "Kendi dev kafana tokmak vuruyorsun; kapağı açılıyor, içi bomboş, kuş kaçıyor.",
+   "eylem": "Kendine kızmak",
+   "obje": "boskafa",
+   "renk": "#6cc0aa",
+   "olcek": 1.0
+  },
+  {
+   "n": 2,
+   "oda": "oda",
+   "yer": "yerde",
+   "yer_ad": "Halat gibi çekilen sen",
+   "metin": "Bırakın beni!",
+   "kisa": "Bırakın beni!",
+   "imge": "İki kişi seni kollarından halat gibi çekiştiriyor, ayakların yerden kesilmiş.",
+   "eylem": "Debelenmek",
+   "obje": "cekistirme",
+   "renk": "#6cc0aa",
+   "olcek": 1.0
+  },
+  {
+   "n": 3,
+   "oda": "oda",
+   "yer": "yerde",
+   "yer_ad": "Ateş çemberi",
+   "metin": "Yandım!",
+   "kisa": "Yandım!",
+   "imge": "Arkan tutuşmuş, çember çizip koşuyor, tavana zıplıyorsun.",
+   "eylem": "Feryat etmek",
+   "obje": "yananadam",
+   "renk": "#6cc0aa",
+   "olcek": 1.0
+  }
+ ]
+}
